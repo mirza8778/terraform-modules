@@ -1,6 +1,6 @@
 # Terraform Modules
 
-Reusable OpenTofu/Terraform modules maintained and offered by [xtralinux.com](https://xtralinux.com).
+Reusable OpenTofu/Terraform modules for multi-cloud infrastructure automation.
 
 ## Modules
 
