@@ -1,0 +1,25 @@
+# gitignore file for Terraform modules
+*.swp
+*.tfstate
+*.bak
+*.backup
+terraform.tfplan
+terraform.tfstate
+.terraform/
+.terragrunt-cache/
+.terraform.lock.hcl
+
+# Terraform sensitive and generated files
+*.tfvars
+*.tfvars.json
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
