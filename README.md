@@ -269,8 +269,8 @@ All modules are map-keyed. Pin with `?ref=vX.Y.Z` at the consumer side.
 ## Support
 
 These modules are open source and free to use. For help architecting or
-managing Terraform infrastructure at scale, [xtralinux.com](https://xtralinux.com)
-offers consulting and managed IaC — [get in touch](https://xtralinux.com).
+managing Terraform infrastructure at scale, [mirza8778]
+offers consulting and managed IaC — [get in touch](mirzaabrarbaig98@gamil.com).
 
 ## License
 
